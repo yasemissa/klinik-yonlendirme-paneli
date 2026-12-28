@@ -2,7 +2,7 @@
 
 Hastane ve kliniklere gelen hasta mesajlarını analiz edip doğru birime yönlendiren, aciliyet durumunu belirleyen ve hızlı bir yanıt taslağı oluşturan bir Streamlit uygulaması.
 
-**Canlı Demo:** [Uygulamayı Aç](https://klinik-yonlendirme-paneli-lmxgvbyedpatpujfqqnql9x.streamlit.app)
+**Canlı Demo:** [Uygulamayı Aç](https://klinik-yonlendirme-paneli-lmgvbyedpatpujfgqnqf9x.streamlit.app)
 
 ## Neden Yaptım?
 Hasta mesajlarının yanlış birime gitmesi (özellikle acil bir durumun sıradan bir şikayet ya da randevu talebi sanılması) ciddi zaman kaybına ve riske yol açabiliyor. Bu projede klasik bir kelime kuralı sistemiyle **Google Gemini API**'nin aynı mesajlar üzerindeki performansını adil bir şekilde kıyaslamak istedim.
